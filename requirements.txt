@@ -1,0 +1,3 @@
+- Python 3
+- An internet connection to retrieve book information
+- The `requests` Python package
